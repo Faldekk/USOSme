@@ -8,7 +8,7 @@ npm.cmd test
 npm.cmd start
 ```
 
-Otwórz pełny adres z kluczem wyświetlony w terminalu przez npm.cmd start. Klucz obowiązuje do zatrzymania serwera. Frontend usuwa go z paska adresu po otwarciu strony i zachowuje w bieżącej karcie. Nie udostępniaj pełnego adresu. Zapis wymaga potwierdzenia podsumowania konkretnego planu. Potwierdzenie jest jednorazowe i wygasa po dwóch minutach. Dodaj przedmioty, numery grup i godziny. Kolejność grup możesz zmieniać przyciskiem „Wyżej”. Widok tygodnia pokazuje pierwsze wybory i zaznacza kolizje. Pola „Pełna w symulacji” pozwalają sprawdzić wybór zapasowy. Plan jest zapisywany w pamięci lokalnej przeglądarki.
+Uruchom npm.cmd start i otwórz zwykły adres wyświetlony w terminalu (domyślnie http://127.0.0.1:4444/). Serwer tworzy losowy klucz sesji i przekazuje go wyłącznie jako ciasteczko HttpOnly; SameSite=Strict. JavaScript strony nie może go odczytać. Ciasteczko wygasa po 12 godzinach. Po restarcie serwera odśwież stronę, aby rozpocząć nową sesję. Zapis wymaga potwierdzenia podsumowania konkretnego planu. Potwierdzenie jest jednorazowe i wygasa po dwóch minutach. Dodaj przedmioty, numery grup i godziny. Kolejność grup możesz zmieniać przyciskiem „Wyżej”. Widok tygodnia pokazuje pierwsze wybory i zaznacza kolizje. Pola „Pełna w symulacji” pozwalają sprawdzić wybór zapasowy. Plan jest zapisywany w pamięci lokalnej przeglądarki.
 
 ## Programy i harmonogramy
 

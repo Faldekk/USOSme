@@ -20,7 +20,7 @@ const assets = new Map([
 const secret = () => randomBytes(32).toString('base64url');
 const digest = value => createHash('sha256').update(value).digest();
 export function createServer({ live, apiKey = secret(), now = Date.now } = {}) {
-  const credential = digest('Bearer ' + apiKey);
+  const credential = digest(apiKey);
   let approval;
   let busy = false;
   return http.createServer(async (req, res) => {
@@ -33,6 +33,7 @@ export function createServer({ live, apiKey = secret(), now = Date.now } = {}) {
       let content;
       try { content = await readFile(new URL(file, import.meta.url)); }
       catch { return json(404, { error: 'Nie znaleziono zasobu.' }); }
+      if (req.url === '/') res.setHeader('Set-Cookie', 'wne_api=' + apiKey + '; Path=/; HttpOnly; SameSite=Strict; Max-Age=43200');
       return res.writeHead(200, { 'Content-Type': type + '; charset=utf-8' }).end(content);
     }
     const program = /^\/programy\/(\d{1,8})\.pdf$/.exec(req.url);
@@ -50,8 +51,10 @@ export function createServer({ live, apiKey = secret(), now = Date.now } = {}) {
     if (req.method !== 'POST') return json(405, { error: 'Użyj POST.' });
     const origin = 'http://127.0.0.1:' + req.socket.localPort;
     if (req.headers.origin !== origin || req.headers.host !== new URL(origin).host) return json(403, { error: 'Otwórz lokalny planer.' });
-    if (!timingSafeEqual(credential, digest(req.headers.authorization ?? ''))) {
-      return json(401, { error: 'Otwórz aktualny adres planera podany w terminalu.' });
+    const session = req.headers.cookie?.split(';').map(value => value.trim())
+      .find(value => value.startsWith('wne_api='))?.slice('wne_api='.length) ?? '';
+    if (!timingSafeEqual(credential, digest(session))) {
+      return json(401, { error: 'Odśwież stronę planera, aby rozpocząć sesję.' });
     }
     if (req.headers['content-type']?.split(';')[0] !== 'application/json') return json(415, { error: 'Wymagany JSON.' });
     let payload;
@@ -99,7 +102,7 @@ export function createServer({ live, apiKey = secret(), now = Date.now } = {}) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const apiKey = secret();
-  createServer({ apiKey, live: async (plan, mode) => (await import('./backend/usos.js')).run(plan, mode) })
-    .listen(4317, '127.0.0.1', () => console.log('Planer WNE: http://127.0.0.1:4317/#' + apiKey));
+  const port = Number(process.env.PORT || 4444);
+  createServer({ live: async (plan, mode) => (await import('./backend/usos.js')).run(plan, mode) })
+    .listen(port, '127.0.0.1', () => console.log('Planer WNE: http://127.0.0.1:' + port + '/'));
 }

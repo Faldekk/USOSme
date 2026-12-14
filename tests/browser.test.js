@@ -7,12 +7,13 @@ import { registerGroup } from '../backend/usos.js';
 
 test('Edge: edycja planu i symulacja oraz odczyt potwierdzenia na makiecie WNE', async () => {
   const browser = await chromium.launch({ channel: 'msedge', headless: true });
-  const apiKey = 'a'.repeat(43);
-  const server = createServer({ apiKey });
+  const server = createServer();
   try {
     await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
     const page = await browser.newPage();
-    await page.goto('http://127.0.0.1:' + server.address().port + '/#' + apiKey);
+    await page.goto('http://127.0.0.1:' + server.address().port + '/');
+    assert.equal(new URL(page.url()).hash, '');
+    assert.equal(await page.evaluate(() => sessionStorage.getItem('wne-api-key')), null);
     await page.getByRole('button', { name: 'Dodaj zajęcia' }).click();
     await page.getByLabel('Nazwa', { exact: true }).fill('Mikroekonomia');
     await page.getByLabel('Kod WNE').fill('2400-FIXTURE');

@@ -6,18 +6,10 @@ const node = (tag, text) => Object.assign(document.createElement(tag), { textCon
 const newGroup = number => ({ number, day: 0, start: '08:00', end: '09:30', full: false });
 const fresh = () => ({ name: '', code: '', type: '', url: '', groups: [newGroup(1)] });
 const storageKey = 'wne-plan-v1';
-const fragment = location.hash.slice(1);
-if (/^[\w-]{43}$/.test(fragment)) {
-  sessionStorage.setItem('wne-api-key', fragment);
-  history.replaceState(null, '', location.pathname);
-}
-const apiKey = sessionStorage.getItem('wne-api-key');
-
 export async function request(payload) {
-  if (!apiKey) throw Error('Otwórz aktualny adres planera podany w terminalu.');
   const response = await fetch('/api/registration', {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + apiKey },
+    headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload)
   });
   const result = await response.json();

@@ -17,8 +17,13 @@ async function withApi(check, live, now) {
   const server = createServer({ live, apiKey, now });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const origin = 'http://127.0.0.1:' + server.address().port;
+  const home = await fetch(origin + '/');
+  const setCookie = home.headers.get('set-cookie') ?? '';
+  assert.match(setCookie, /HttpOnly/i);
+  assert.match(setCookie, /SameSite=Strict/i);
+  const sessionCookie = setCookie.split(';')[0];
   const post = (body, headers = {}) => fetch(origin + '/api/registration', {
-    method: 'POST', headers: { Origin: origin, Authorization: 'Bearer ' + apiKey, 'Content-Type': 'application/json', ...headers },
+    method: 'POST', headers: { Origin: origin, Cookie: sessionCookie, 'Content-Type': 'application/json', ...headers },
     body: typeof body === 'string' ? body : JSON.stringify(body)
   });
   try { await check(post, origin); } finally { await new Promise(resolve => server.close(resolve)); }
@@ -41,10 +46,10 @@ test('API odrzuca złą metodę, obce pochodzenie, nieprawidłowy JSON i zły pl
   assert.equal((await post({ mode: 'simulate', plan: [] })).status, 400);
 }));
 
-test('API wymaga klucza także przy prawidłowym Origin i Host', () => withApi(async post => {
+test('API wymaga ciasteczka sesji także przy prawidłowym Origin i Host', () => withApi(async post => {
   const plan = [item([group(1)])];
-  assert.equal((await post({ mode: 'live', plan, confirm: true }, { Authorization: '' })).status, 401);
-  assert.equal((await post({ mode: 'inspect', plan }, { Authorization: 'Bearer wrong' })).status, 401);
+  assert.equal((await post({ mode: 'live', plan, confirm: true }, { Cookie: '' })).status, 401);
+  assert.equal((await post({ mode: 'inspect', plan }, { Cookie: 'wne_api=wrong' })).status, 401);
 }, () => assert.fail('Nieautoryzowana operacja')));
 
 test('Jednorazowa zgoda obowiązuje dla dokładnego planu i wygasa', async () => {
