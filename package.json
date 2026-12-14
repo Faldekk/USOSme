@@ -1,0 +1,1 @@
+{"name":"wne-planer","private":true,"type":"module","scripts":{"start":"node server.js","test":"node --test"},"dependencies":{"playwright-core":"^1.58.0"}}

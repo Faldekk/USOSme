@@ -1,0 +1,3484 @@
+{
+  "2026L:2400-L1PPNIE": {
+    "groups": [
+      {
+        "type": "Laboratorium",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      },
+      {
+        "type": "Laboratorium",
+        "number": 132,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPNIE"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPNIE&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-L1PPMI2": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 121,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 132,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      },
+      {
+        "type": "Wykład",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPMI2"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPMI2&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-L1PPMA1": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 121,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 132,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMA1",
+        "irregular": true
+      },
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMA1"
+      },
+      {
+        "type": "Wykład",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPMA1"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPMA1&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-L1PPDSO": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 121,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 132,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPDSO",
+        "irregular": true
+      },
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPDSO"
+      },
+      {
+        "type": "Wykład",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPDSO"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPDSO&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-L1PPAM2": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          },
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          },
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          },
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 4,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 4,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          },
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 121,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          },
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAM2"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPAM2&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-FIM1NI": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-FIM1NI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-FIM1NI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 3,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-FIM1NI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 4,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-FIM1NI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 5,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1NI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 6,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-FIM1NI"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-FIM1NI&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-FIM1MII": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-FIM1MII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-FIM1MII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 3,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-FIM1MII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 4,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-FIM1MII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 5,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-FIM1MII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 6,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1MII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 7,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-FIM1MII"
+      },
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-FIM1MII"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-FIM1MII&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-FIM1MAI": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-FIM1MAI"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-FIM1MAI"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 3,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-FIM1MAI"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 4,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-FIM1MAI"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 5,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1MAI",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 6,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-FIM1MAI",
+        "irregular": true
+      },
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-FIM1MAI"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-FIM1MAI&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-FIM1AMII": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          },
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-FIM1AMII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-FIM1AMII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 3,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-FIM1AMII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 4,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-FIM1AMII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 5,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-FIM1AMII"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 6,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1AMII"
+      },
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1AMII"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-FIM1AMII&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-FIM1RACI": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-FIM1RACI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-FIM1RACI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 3,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-FIM1RACI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 4,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1RACI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 5,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-FIM1RACI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 6,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-FIM1RACI"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 7,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-FIM1RACI"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-FIM1RACI&cdyd_kod=2026L&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPAL": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          },
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          },
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          },
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 4,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 4,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 121,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPAL"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPAL&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPAM1": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          },
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          },
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          },
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 4,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 4,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          },
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 121,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          },
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          },
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPAM1"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPAM1&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPMI1": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 121,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 132,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      },
+      {
+        "type": "Wykład",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPMI1"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPMI1&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPWDE": {
+    "groups": [
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPWDE",
+        "irregular": true
+      },
+      {
+        "type": "Wykład",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPWDE",
+        "irregular": true
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPWDE&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPWDS": {
+    "groups": [
+      {
+        "type": "Warsztaty",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          },
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          },
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          },
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      },
+      {
+        "type": "Warsztaty",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          },
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPWDS",
+        "irregular": true
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPWDS&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPRFP": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 106,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 2,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 0,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 121,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 131,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 132,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPRFP"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPRFP&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPFIL": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPFIL"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPFIL"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPFIL&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPHG": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 103,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 104,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 105,
+        "meetings": [
+          {
+            "day": 3,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 107,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 108,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 109,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 110,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "08:00",
+            "end": "09:30"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 111,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "09:45",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 112,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 113,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 114,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 115,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 116,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "18:30",
+            "end": "20:00"
+          }
+        ],
+        "code": "2400-L1PPHG"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPHG&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-L1PPSOC": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 101,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-L1PPSOC"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 102,
+        "meetings": [
+          {
+            "day": 1,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-L1PPSOC"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-L1PPSOC&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-ZL1MI2": {
+    "groups": [],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-ZL1MI2&cdyd_kod=2026L&plan_division=semester",
+    "pending": [
+      {
+        "label": "Wykład 1",
+        "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazGrupyZajec&zaj_cyk_id=604679"
+      },
+      {
+        "label": "Ćwiczenia 1, 2, 3",
+        "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazGrupyZajec&zaj_cyk_id=604680"
+      }
+    ],
+    "date": "2026-12-14"
+  },
+  "2026L:2400-ZL1MA1": {
+    "groups": [],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-ZL1MA1&cdyd_kod=2026L&plan_division=semester",
+    "pending": [
+      {
+        "label": "Wykład 1",
+        "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazGrupyZajec&zaj_cyk_id=604677"
+      },
+      {
+        "label": "Ćwiczenia 1, 2, 3",
+        "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazGrupyZajec&zaj_cyk_id=604678"
+      }
+    ],
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-ZL1DSO": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 5,
+            "start": "15:45",
+            "end": "19:00"
+          }
+        ],
+        "code": "2400-ZL1DSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 5,
+            "start": "15:45",
+            "end": "19:00"
+          }
+        ],
+        "code": "2400-ZL1DSO",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 3,
+        "meetings": [
+          {
+            "day": 5,
+            "start": "08:00",
+            "end": "15:30"
+          }
+        ],
+        "code": "2400-ZL1DSO",
+        "irregular": true
+      },
+      {
+        "type": "Wykład",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 5,
+            "start": "11:30",
+            "end": "15:30"
+          }
+        ],
+        "code": "2400-ZL1DSO",
+        "irregular": true
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-ZL1DSO&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026Z:2400-ZL1NIE": {
+    "groups": [
+      {
+        "type": "Ćwiczenia",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 6,
+            "start": "11:30",
+            "end": "19:00"
+          }
+        ],
+        "code": "2400-ZL1NIE",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 6,
+            "start": "08:00",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-ZL1NIE",
+        "irregular": true
+      },
+      {
+        "type": "Ćwiczenia",
+        "number": 3,
+        "meetings": [
+          {
+            "day": 5,
+            "start": "08:00",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-ZL1NIE",
+        "irregular": true
+      },
+      {
+        "type": "Wykład",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 6,
+            "start": "08:00",
+            "end": "11:15"
+          }
+        ],
+        "code": "2400-ZL1NIE",
+        "irregular": true
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-ZL1NIE&cdyd_kod=2026Z&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026L:2400-ZL1WPP": {
+    "groups": [],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-ZL1WPP&cdyd_kod=2026L&plan_division=semester",
+    "pending": [
+      {
+        "label": "Wykład 1",
+        "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazGrupyZajec&zaj_cyk_id=604683"
+      },
+      {
+        "label": "Ćwiczenia 1, 2, 3",
+        "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazGrupyZajec&zaj_cyk_id=604684"
+      }
+    ],
+    "date": "2026-12-14"
+  },
+  "2026L:2400-ZL1RFP": {
+    "groups": [],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-ZL1RFP&cdyd_kod=2026L&plan_division=semester",
+    "pending": [
+      {
+        "label": "Wykład 1",
+        "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazGrupyZajec&zaj_cyk_id=604681"
+      },
+      {
+        "label": "Ćwiczenia 1, 2, 3",
+        "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazGrupyZajec&zaj_cyk_id=604682"
+      }
+    ],
+    "date": "2026-12-14"
+  },
+  "2026:2400-FIM1HE": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-FIM1HE"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1HE"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-FIM1HE&cdyd_kod=2026&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026:2400-FIM1HOG": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "11:30",
+            "end": "13:00"
+          }
+        ],
+        "code": "2400-FIM1HOG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "13:15",
+            "end": "14:45"
+          }
+        ],
+        "code": "2400-FIM1HOG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 3,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-FIM1HOG"
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 4,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1HOG"
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-FIM1HOG&cdyd_kod=2026&plan_division=semester",
+    "date": "2026-12-14"
+  },
+  "2026:2400-FIM1DEM": {
+    "groups": [
+      {
+        "type": "Konwersatorium",
+        "number": 1,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "15:00",
+            "end": "16:30"
+          }
+        ],
+        "code": "2400-FIM1DEM",
+        "irregular": true
+      },
+      {
+        "type": "Konwersatorium",
+        "number": 2,
+        "meetings": [
+          {
+            "day": 4,
+            "start": "16:45",
+            "end": "18:15"
+          }
+        ],
+        "code": "2400-FIM1DEM",
+        "irregular": true
+      }
+    ],
+    "url": "https://usosweb.wne.uw.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPlanZajecPrzedmiotu&prz_kod=2400-FIM1DEM&cdyd_kod=2026&plan_division=semester",
+    "date": "2026-12-14"
+  }
+}
