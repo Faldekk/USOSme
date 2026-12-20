@@ -1,10 +1,11 @@
-import { request, addFromProgram } from './app.js';
+import { request, addFromProgram, groupRank } from './app.js';
 import { days } from './plan.js';
 
 const byId = id => document.getElementById(id);
 const planner = byId('planner-tab');
 const programs = byId('programs-tab');
 const detail = byId('program-detail');
+const programStatus = byId('program-status');
 const cohort = byId('program-cohort');
 const degree = byId('program-degree');
 const choice = byId('program-choice');
@@ -14,8 +15,32 @@ let schedules = {};
 const semester = byId('semester');
 const normalized = text => text.toLowerCase().replace(/[^\p{L}\d]/gu, '');
 
+const search = byId('search');
+function filterSubjects() {
+  const query = normalized(search.value);
+  let count = 0;
+  for (const section of detail.querySelectorAll('section')) {
+    for (const card of section.querySelectorAll('article')) {
+      for (const row of card.querySelectorAll('li')) {
+        const match = normalized(row.firstElementChild.textContent).includes(query)
+          || [...row.querySelectorAll('input, option')].some(field => normalized(field.value).includes(query));
+        row.hidden = !match;
+        if (match) count++;
+      }
+      card.hidden = !!query && !card.querySelector('li:not([hidden])');
+    }
+    section.hidden = !!query && !section.querySelector('article:not([hidden])');
+  }
+  byId('search-status').textContent = query ? (count ? 'Pasujące pozycje: ' + count : 'Brak wyników. Zmień semestr lub nazwę.') : '';
+}
+search.oninput = filterSubjects;
+document.addEventListener('planchange', () => {
+  for (const button of detail.querySelectorAll('.group-add')) button.refreshRank();
+});
+
 function groupPicker(subject, term) {
   const panel = element('details', '');
+  panel.className = 'group-picker';
   panel.append(element('summary', 'Wybierz grupę'));
   const input = document.createElement('input');
   input.placeholder = 'Kod 2400-…';
@@ -40,26 +65,43 @@ function groupPicker(subject, term) {
     : matches.length ? 'Kod według nazwy w katalogu UW' : 'Wpisz kod przedmiotu WNE z USOSweb.');
   const button = element('button', 'Pobierz grupy · ' + term);
   const output = element('div', '');
+  output.className = 'group-results';
+  const feedback = element('p', '');
+  feedback.className = 'picker-status';
+  feedback.setAttribute('role', 'status');
   function showSaved() {
     const saved = schedules[term + ':' + input.value.trim()];
     output.replaceChildren();
     if (saved) display(saved);
   }
-  input.oninput = showSaved;
+  input.oninput = () => { feedback.textContent = ''; showSaved(); };
   panel.addEventListener('toggle', () => {
     if (panel.open && !output.childNodes.length) showSaved();
   });
   button.onclick = async () => {
     const code = input.value.trim();
-    button.disabled = true;
-    input.disabled = true;
-    output.textContent = 'Pobieram plan WNE…';
+    if (!code) {
+      feedback.classList.add('error');
+      feedback.textContent = 'Wpisz kod przedmiotu, aby pobrać grupy.';
+      input.focus();
+      return;
+    }
+    button.disabled = input.disabled = true;
+    const label = button.textContent;
+    button.textContent = 'Pobieranie…';
+    feedback.classList.remove('error');
+    feedback.textContent = 'Pobieram grupy. Jeśli WNE jest przeciążone, planer ponowi odczyt.';
     try {
       const result = await request({mode:'schedule', code, term});
-      display(result);
+      if (result.groups.length || !output.querySelector('.group-option')) display(result);
+      feedback.textContent = result.groups.length
+        ? 'Liczba pobranych grup: ' + result.groups.length + '.'
+        : output.querySelector('.group-option') ? 'Brak aktualnych terminów. Nadal wyświetlam zapisany plan.' : 'Brak aktualnych terminów.';
     } catch (error) {
-      output.textContent = error.message;
+      feedback.classList.add('error');
+      feedback.textContent = error.message + (output.querySelector('.group-option') ? ' Nadal możesz wybrać zapisaną grupę.' : '');
     } finally {
+      button.textContent = label;
       button.disabled = input.disabled = false;
     }
   };
@@ -78,11 +120,29 @@ function groupPicker(subject, term) {
       output.append(Object.assign(element('a','Plan źródłowy WNE ↗'), {href:result.url, target:'_blank', rel:'noreferrer'}));
       for (const group of result.groups) {
         const times = group.meetings.map(m => days[m.day] + ' ' + m.start + '–' + m.end);
-        const add = element('button', '+ ' + group.type + ' · gr. ' + group.number + ' · ' + times.join(', ')
-          + (group.irregular ? ' · nieregularnie' : ''));
-        const status = element('small','');
+        const row = element('div', '');
+        row.className = 'group-option';
+        const description = element('div', '');
+        const title = group.type + ' · gr. ' + group.number;
+        const status = element('small', '');
+        status.className = 'group-feedback';
+        status.setAttribute('role', 'status');
+        description.append(element('strong', title),
+          element('small', times.join(', ') + (group.irregular ? ' · nieregularnie' : '')), status);
+        const add = element('button', '+ Dodaj');
+        add.className = 'group-add';
+        add.setAttribute('aria-label', 'Dodaj do planu: ' + title);
+        add.refreshRank = () => {
+          const rank = groupRank(term, group);
+          add.disabled = rank >= 0;
+          add.textContent = rank < 0 ? '+ Dodaj' : rank === 0 ? '✓ Pierwszy wybór' : '✓ Zapasowa ' + rank;
+          add.setAttribute('aria-label', (rank < 0 ? 'Dodaj do planu' : add.textContent) + ': ' + title);
+          status.textContent = '';
+        };
+        add.refreshRank();
         add.onclick = () => { status.textContent = addFromProgram(subject.name, term, group); };
-        output.append(add,status);
+        row.append(description, add);
+        output.append(row);
       }
   }
   if (subject.code) input.value = subject.code;
@@ -92,7 +152,15 @@ function groupPicker(subject, term) {
       ? 'Wybierz grupę (' + saved.groups.length + ')' : 'Grupy bez terminów';
     button.textContent = 'Odśwież z WNE · ' + term;
   }
-  panel.append(hint,input,options,button,output);
+  const body = element('div', '');
+  body.className = 'picker-body';
+  const controls = element('div', '');
+  controls.className = 'picker-controls';
+  const label = element('label', 'Kod przedmiotu');
+  label.append(input);
+  controls.append(label, options, button);
+  body.append(controls, hint, feedback, output);
+  panel.append(body);
   return panel;
 }
 
@@ -107,6 +175,7 @@ function showPrograms(active) {
 function render() {
   const program = catalog.find(entry => entry.id === choice.value);
   detail.replaceChildren();
+  byId('search-status').textContent = '';
   if (!program) {
     detail.append(element('p', 'Brak programu dla wybranego rocznika i stopnia.'));
     return;
@@ -182,6 +251,7 @@ function render() {
     year.append(columns);
     detail.append(year);
   }
+  filterSubjects();
 }
 
 function filter() {
@@ -200,7 +270,7 @@ planner.onclick = () => showPrograms(false);
 programs.onclick = async () => {
   showPrograms(true);
   if (catalog) return;
-  detail.textContent = 'Wczytuję programy…';
+  programStatus.textContent = 'Wczytuję programy…';
   try {
     const response = await fetch('/programy.json');
     if (!response.ok) throw Error();
@@ -211,7 +281,9 @@ programs.onclick = async () => {
     cohort.onchange = degree.onchange = filter;
     choice.onchange = render;
     filter();
+    programStatus.textContent = '';
   } catch {
-    detail.textContent = 'Nie udało się wczytać programów studiów.';
+    catalog = undefined;
+    programStatus.textContent = 'Nie udało się wczytać programów studiów. Kliknij kartę ponownie, aby spróbować jeszcze raz.';
   }
 };

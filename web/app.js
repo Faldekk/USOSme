@@ -24,24 +24,39 @@ function calendar() {
     const group = item.groups[0];
     return [group, ...(group.extra ?? [])].map(slot => ({...slot, number: group.number, name: item.name}));
   });
+  let conflicts = 0;
   el('#week').replaceChildren(...days.map((day, index) => {
     const column = node('div', '');
     column.className = 'day';
     column.append(node('strong', day));
     const events = primary.filter(group => group.day === index).sort((a, b) => a.start.localeCompare(b.start));
+    if (!events.length) column.append(Object.assign(node('span', '—'), { className: 'day-empty', ariaHidden: 'true' }));
     for (const group of events) {
       const conflict = events.some(other => other !== group && overlaps(other, group));
-      const event = node('div', group.start + '–' + group.end + ' · ' + group.name + ' · gr. ' + group.number + (conflict ? ' · Kolizja' : ''));
+      if (conflict) conflicts++;
+      const event = node('div', '');
+      event.append(node('span', group.start + '–' + group.end), node('b', group.name),
+        node('span', 'Grupa ' + group.number + (conflict ? ' · Kolizja' : '')));
       event.className = 'event' + (conflict ? ' conflict' : '');
       column.append(event);
     }
     return column;
   }));
+  const summary = el('#week-summary');
+  summary.textContent = conflicts ? 'Terminy z kolizją: ' + conflicts
+    : primary.length ? 'Pierwsze wybory · bez kolizji' : 'Pierwsze wybory';
+  summary.classList.toggle('warning', conflicts > 0);
+}
+
+export function groupRank(term, group) {
+  const item = plan.find(entry => entry.code === group.code && entry.type === group.type && entry.term === term);
+  return item?.groups.findIndex(choice => choice.number === group.number) ?? -1;
 }
 
 function save() {
   localStorage.setItem(storageKey, JSON.stringify(plan));
   calendar();
+  document.dispatchEvent(new Event('planchange'));
 }
 
 function bind(container, data) {
@@ -86,7 +101,15 @@ function render() {
     }
     return card;
   }));
-  if (!plan.length) el('#courses').append(node('p', 'Dodaj pierwszy przedmiot, aby zacząć układać plan.'));
+  el('#course-count').textContent = 'Pozycje w planie: ' + plan.length;
+  if (!plan.length) {
+    const empty = node('div', '');
+    empty.className = 'empty';
+    const browse = node('button', 'Przejdź do programów studiów');
+    browse.onclick = () => { el('#programs-tab').click(); el('#programs-tab').focus(); };
+    empty.append(node('p', 'Wybierz grupę z programu studiów albo dodaj zajęcia ręcznie.'), browse);
+    el('#courses').append(empty);
+  }
   save();
 }
 

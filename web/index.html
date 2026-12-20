@@ -9,33 +9,38 @@
   <script type="module" src="/programy.js"></script>
 </head>
 <body>
-  <header><span class="mark">WNE</span><strong>Planer rejestracji</strong><a href="https://usosweb.wne.uw.edu.pl/" target="_blank" rel="noreferrer">USOSweb ↗</a></header>
-  <nav class="tabs" aria-label="Widoki planera">
+  <header><div class="shell header-inner"><span class="mark">WNE</span><div class="brand"><strong>Planer WNE</strong><small>Uniwersytet Warszawski</small></div><a href="https://usosweb.wne.uw.edu.pl/" target="_blank" rel="noreferrer">USOSweb ↗</a></div></header>
+  <nav aria-label="Widoki planera"><div class="shell tabs">
     <button id="planner-tab" type="button" aria-controls="planner" aria-pressed="true">Plan zajęć</button>
     <button id="programs-tab" type="button" aria-controls="programs" aria-pressed="false">Programy studiów</button>
-  </nav>
+  </div></nav>
   <main id="planner">
-    <div class="intro"><div><h1>Twój plan zajęć</h1><p>Ustaw grupy w kolejności wyboru. Plan zapisuje się w tej przeglądarce.</p></div><button id="add" type="button">+ Dodaj zajęcia</button></div>
-    <section class="week" aria-label="Plan tygodniowy" id="week"></section>
+    <div class="intro"><div><h1>Twój plan zajęć</h1><p>Ułóż tydzień, wybierz grupy zapasowe i sprawdź kolizje przed rejestracją.</p></div><button id="add" type="button">+ Dodaj zajęcia</button></div>
+    <div class="section-heading"><h2 id="week-title">Plan tygodniowy</h2><small><span id="week-summary">Pierwsze wybory</span></small></div>
+    <section class="week" aria-labelledby="week-title" id="week" tabindex="0"></section>
     <div class="columns">
-      <section><h2>Przedmioty i grupy</h2><div id="courses"></div></section>
-      <aside><h2>Rejestracja</h2><p>Symulacja używa zaznaczonych limitów. Zapis otwiera osobne okno Edge, w którym logujesz się do WNE.</p>
+      <section><div class="section-heading"><h2>Przedmioty i grupy</h2><small id="course-count"></small></div><div id="courses"></div></section>
+      <aside class="registration"><h2>Rejestracja</h2><p>Sprawdź kolejność grup w symulacji lub odczytaj limity z WNE. Zapis wymaga potwierdzenia.</p>
+        <div class="registration-actions">
         <button id="simulate" type="button">Symuluj zapis</button>
         <button id="inspect" type="button">Sprawdź grupy w WNE</button><button id="live" type="button">Zapisz w USOSweb</button>
+        </div>
         <div id="result" role="status" aria-live="polite"></div>
       </aside>
     </div>
   </main>
   <main id="programs" hidden>
-    <h1>Programy studiów WNE</h1>
-    <p>Wybierz rocznik rozpoczęcia studiów, kierunek i formę studiów.</p>
+    <div class="intro"><div><h1>Programy studiów WNE</h1><p>Wybierz program i semestr, a potem dodaj grupy bezpośrednio do planu.</p></div></div>
     <div class="program-filters">
       <label>Rocznik<select id="program-cohort" aria-label="Rocznik"></select></label>
       <label>Stopień<select id="program-degree" aria-label="Stopień"><option value="1">I stopnia</option><option value="2">II stopnia</option></select></label>
       <label>Program<select id="program-choice" aria-label="Program"></select></label>
+      <label>Semestr<select id="semester" aria-label="Semestr"></select></label>
     </div>
-    <label>Semestr<select id="semester" aria-label="Semestr"></select></label>
-    <div id="program-detail" aria-live="polite"></div>
+    <label class="search">Szukaj w programie<input type="search" id="search" placeholder="Nazwa przedmiotu lub kod WNE"></label>
+    <p id="search-status" role="status"></p>
+    <p id="program-status" role="status"></p>
+    <div id="program-detail"></div>
   </main>
   <template id="course-template">
     <article>

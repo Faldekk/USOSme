@@ -35,7 +35,7 @@ test('Edge: edycja planu i symulacja oraz odczyt potwierdzenia na makiecie WNE',
     assert.equal(await page.locator('#program-detail section .semesters article').count(), 1);
     const micro = page.locator('#program-detail li').filter({hasText:'Mikroekonomia II'}).first();
     await micro.locator('summary').click();
-    await micro.locator('details div button').first().click();
+    await micro.getByRole('button', { name: /^Dodaj do planu:/ }).first().click();
     assert.match(await micro.innerText(), /Dodano do planu/);
     await page.locator('.saved-plans').locator('..').locator('summary').first().click();
     const saved = page.locator('.saved-plans');
